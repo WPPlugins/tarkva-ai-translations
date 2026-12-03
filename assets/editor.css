@@ -1,0 +1,65 @@
+body.tarkva-ait-editing{margin-inline-end:400px}
+#tarkva-ait-editor{position:fixed;z-index:999999;inset-block:0;inset-inline-end:0;width:400px;box-sizing:border-box;margin:0;padding:0;overflow-y:auto;background:#fff;color:#1d2327;border-inline-start:1px solid #dcdcde;box-shadow:-6px 0 24px rgba(0,0,0,.1);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:start;letter-spacing:normal;text-transform:none}
+.admin-bar #tarkva-ait-editor{inset-block-start:32px}
+#tarkva-ait-editor *{box-sizing:border-box;font-family:inherit;letter-spacing:normal;text-transform:none}
+#tarkva-ait-editor header{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:12px 12px 12px 20px;background:#1d2327;color:#fff}
+#tarkva-ait-editor h2{margin:0;padding:0;font-size:16px;line-height:1.3;font-weight:600;color:#fff}
+#tarkva-ait-editor .tarkva-ait-e-close{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;color:#fff;font-size:24px;line-height:1;text-decoration:none}
+#tarkva-ait-editor .tarkva-ait-e-close:hover,#tarkva-ait-editor .tarkva-ait-e-close:focus{background:rgba(255,255,255,.15);color:#fff}
+#tarkva-ait-editor .tarkva-ait-e-section{margin:0;padding:16px 20px;border-block-end:1px solid #f0f0f1}
+#tarkva-ait-editor h3,#tarkva-ait-editor label.tarkva-ait-e-label{display:block;margin:0 0 6px;padding:0;font-size:13px;line-height:1.4;font-weight:600;color:#1d2327}
+#tarkva-ait-editor a{color:#2271b1}
+#tarkva-ait-editor select,#tarkva-ait-editor textarea,#tarkva-ait-editor input[type=search]{display:block;width:100%;max-width:none;height:auto;min-height:40px;margin:0;padding:8px 10px;background-color:#fff;color:#1d2327;border:1px solid #8c8f94;border-radius:6px;font-size:14px;line-height:1.5;box-shadow:none}
+#tarkva-ait-editor select:focus,#tarkva-ait-editor textarea:focus,#tarkva-ait-editor input[type=search]:focus{border-color:#2271b1;outline:2px solid rgba(34,113,177,.25);outline-offset:0}
+#tarkva-ait-editor textarea{min-height:120px;resize:vertical}
+#tarkva-ait-editor input[type=search]{padding-inline-start:36px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2350575e' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:11px 50%;background-size:16px}
+#tarkva-ait-editor button{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:auto;min-height:36px;margin:0;padding:6px 14px;background:#fff;color:#1d2327;border:1px solid #8c8f94;border-radius:6px;font-size:14px;font-weight:500;line-height:1.4;cursor:pointer;box-shadow:none;text-decoration:none}
+#tarkva-ait-editor button:hover{background:#f6f7f7;border-color:#1d2327}
+#tarkva-ait-editor button:focus-visible{outline:2px solid #2271b1;outline-offset:1px}
+#tarkva-ait-editor button:disabled{opacity:.5;cursor:default}
+#tarkva-ait-editor .tarkva-ait-e-primary{background:#2271b1;border-color:#2271b1;color:#fff}
+#tarkva-ait-editor .tarkva-ait-e-primary:hover{background:#135e96;border-color:#135e96;color:#fff}
+#tarkva-ait-editor .tarkva-ait-e-follow{display:flex;align-items:center;gap:10px;margin:16px 0 2px;padding:0;font-size:14px;font-weight:500;color:#1d2327;cursor:pointer}
+#tarkva-ait-editor .tarkva-ait-e-switch{appearance:none;-webkit-appearance:none;position:relative;flex:none;width:36px;min-width:36px;height:20px;margin:0;padding:0;border:0;border-radius:10px;background:#c3c4c7;cursor:pointer;box-shadow:none;transition:background .15s}
+#tarkva-ait-editor .tarkva-ait-e-switch::before{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .15s}
+#tarkva-ait-editor .tarkva-ait-e-switch::after{content:none;display:none}
+#tarkva-ait-editor .tarkva-ait-e-switch:checked{background:#2271b1}
+#tarkva-ait-editor .tarkva-ait-e-switch:checked::before{left:19px}
+#tarkva-ait-editor .tarkva-ait-e-switch:focus-visible{outline:2px solid #2271b1;outline-offset:2px}
+#tarkva-ait-editor .tarkva-ait-e-hint{margin:2px 0 0 46px;padding:0;font-size:13px;line-height:1.45;color:#50575e}
+#tarkva-ait-editor .tarkva-ait-e-pick{margin:16px 20px;padding:12px 14px;background:#f0f6fc;border-radius:6px;color:#1d2327}
+#tarkva-ait-editor .tarkva-ait-e-detail{margin:0;padding:16px 20px;background:#f6f7f7;border-block-end:1px solid #dcdcde}
+#tarkva-ait-editor .tarkva-ait-e-cardhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#tarkva-ait-editor .tarkva-ait-e-cardhead h3{margin:0}
+#tarkva-ait-editor .tarkva-ait-e-move{display:flex;gap:2px}
+#tarkva-ait-editor .tarkva-ait-e-move button{min-height:28px;padding:2px 8px;font-size:13px;background:transparent;border-color:transparent;color:#2271b1}
+#tarkva-ait-editor .tarkva-ait-e-move button:hover{background:#fff;border-color:#c3c4c7}
+#tarkva-ait-editor .tarkva-ait-e-original{max-height:180px;overflow-y:auto;margin:0 0 14px;padding:10px 12px;background:#fff;border:1px solid #dcdcde;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;color:#1d2327}
+#tarkva-ait-editor .tarkva-ait-e-detail>h3{margin:0 0 8px}
+#tarkva-ait-editor .tarkva-ait-e-rows{display:flex;flex-direction:column;gap:10px}
+#tarkva-ait-editor .tarkva-ait-e-rows>.tarkva-ait-e-hint{margin:0}
+#tarkva-ait-editor .tarkva-ait-e-row{margin:0;padding:10px 12px;background:#fff;border:1px solid #dcdcde;border-radius:6px}
+#tarkva-ait-editor .tarkva-ait-e-row.is-page{border-color:#2271b1;box-shadow:0 0 0 1px #2271b1}
+#tarkva-ait-editor .tarkva-ait-e-rowhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:13px}
+#tarkva-ait-editor .tarkva-ait-e-rowhead strong{font-weight:600}
+#tarkva-ait-editor .tarkva-ait-e-state{font-size:12px;font-weight:500;color:#008a20}
+#tarkva-ait-editor .tarkva-ait-e-state.is-open{color:#d63638}
+#tarkva-ait-editor .tarkva-ait-e-row textarea{min-height:64px}
+#tarkva-ait-editor .tarkva-ait-e-rowactions{display:flex;gap:6px;margin:8px 0 0}
+#tarkva-ait-editor .tarkva-ait-e-rowactions button{min-height:30px;padding:3px 10px;font-size:13px}
+#tarkva-ait-editor .tarkva-ait-e-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0}
+#tarkva-ait-editor .tarkva-ait-e-status{margin:12px 20px 0;padding:0;font-size:13px;color:#1d2327}
+#tarkva-ait-editor .tarkva-ait-e-status:empty{display:none}
+#tarkva-ait-editor .tarkva-ait-e-texts{border-block-end:0}
+#tarkva-ait-editor .tarkva-ait-e-count{margin:10px 0 6px;padding:0;font-size:13px;color:#50575e}
+#tarkva-ait-editor .tarkva-ait-e-list{margin:0 -8px;padding:0;list-style:none}
+#tarkva-ait-editor .tarkva-ait-e-list li{margin:0;padding:0;list-style:none;background:none}
+#tarkva-ait-editor .tarkva-ait-e-list li::before,#tarkva-ait-editor .tarkva-ait-e-list li::marker{content:none}
+#tarkva-ait-editor .tarkva-ait-e-list button{display:block;width:100%;min-height:34px;padding:6px 8px;background:none;border:0;border-inline-start:3px solid transparent;border-radius:0 4px 4px 0;font-weight:400;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tarkva-ait-editor .tarkva-ait-e-list button::before{content:"";display:inline-block;width:8px;height:8px;margin-inline-end:10px;border-radius:50%;background:#00a32a;vertical-align:middle}
+#tarkva-ait-editor .tarkva-ait-e-list .is-open button::before{background:#d63638}
+#tarkva-ait-editor .tarkva-ait-e-list button:hover{background:#f0f0f1;border-color:transparent;border-inline-start-color:#c3c4c7}
+#tarkva-ait-editor .tarkva-ait-e-list .is-current button{background:#f0f6fc;border-inline-start-color:#2271b1;font-weight:600}
+.tarkva-ait-e-hover{outline:2px dashed #2271b1!important;outline-offset:2px;cursor:pointer}
+.tarkva-ait-e-selected{outline:2px solid #2271b1!important;outline-offset:2px}
+@media (max-width:782px){.admin-bar #tarkva-ait-editor{inset-block-start:46px}body.tarkva-ait-editing{margin-inline-end:0}#tarkva-ait-editor{inset-block-start:auto;height:60vh;width:100%;border-inline-start:0;border-block-start:1px solid #dcdcde}}

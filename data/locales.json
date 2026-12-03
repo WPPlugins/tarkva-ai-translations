@@ -1,0 +1,1865 @@
+{
+    "af": {
+        "name": "Afrikaans",
+        "native": "Afrikaans",
+        "iso": "af",
+        "hreflang": "af",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "af"
+    },
+    "am": {
+        "name": "Amharic",
+        "native": "አማርኛ",
+        "iso": "am",
+        "hreflang": "am",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "geez"
+    },
+    "ar": {
+        "name": "Arabic",
+        "native": "العربية",
+        "iso": "ar",
+        "hreflang": "ar",
+        "dir": "rtl",
+        "nplurals": 6,
+        "plural": "(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))))",
+        "google": "ar",
+        "alphabet": "arabic"
+    },
+    "arg": {
+        "name": "Aragonese",
+        "native": "Aragonés",
+        "iso": "an",
+        "hreflang": "arg",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "arq": {
+        "name": "Algerian Arabic",
+        "native": "الدارجة الجزايرية",
+        "iso": "ar",
+        "hreflang": "arq",
+        "dir": "rtl",
+        "nplurals": 6,
+        "plural": "(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))))",
+        "alphabet": "arabic"
+    },
+    "art_xemoji": {
+        "name": "Emoji",
+        "native": "🌏🌍🌎 (Emoji)",
+        "iso": "art",
+        "hreflang": "art-xemoji",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "emoji"
+    },
+    "art_xpirate": {
+        "name": "English (Pirate)",
+        "native": "English (Pirate)",
+        "iso": "art",
+        "hreflang": "art-xpirate",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "xx-pirate"
+    },
+    "ary": {
+        "name": "Moroccan Arabic",
+        "native": "العربية المغربية",
+        "iso": "ar",
+        "hreflang": "ary",
+        "dir": "rtl",
+        "nplurals": 6,
+        "plural": "(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))))",
+        "alphabet": "arabic"
+    },
+    "as": {
+        "name": "Assamese",
+        "native": "অসমীয়া",
+        "iso": "as",
+        "hreflang": "as",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "assamese"
+    },
+    "ast": {
+        "name": "Asturian",
+        "native": "Asturianu",
+        "iso": "ast",
+        "hreflang": "ast",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "az": {
+        "name": "Azerbaijani",
+        "native": "Azərbaycan dili",
+        "iso": "az",
+        "hreflang": "az",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "az"
+    },
+    "az_TR": {
+        "name": "Azerbaijani (Turkey)",
+        "native": "Azərbaycan Türkcəsi",
+        "iso": "az",
+        "hreflang": "az-TR",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "azb": {
+        "name": "South Azerbaijani",
+        "native": "تۆرکجه‌ (آذربایجان تۆرکجه‌سی)",
+        "iso": "az",
+        "hreflang": "azb",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "persian"
+    },
+    "ba": {
+        "name": "Bashkir",
+        "native": "башҡорт теле",
+        "iso": "ba",
+        "hreflang": "ba",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "cyrillic"
+    },
+    "bal": {
+        "name": "Catalan (Balear)",
+        "native": "Català (Balear)",
+        "iso": "bal",
+        "hreflang": "bal",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "bcc": {
+        "name": "Balochi (Southern)",
+        "native": "بلوچی مکرانی",
+        "iso": "bcc",
+        "hreflang": "bcc",
+        "dir": "rtl",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "balochi"
+    },
+    "bel": {
+        "name": "Belarusian",
+        "native": "Беларуская мова",
+        "iso": "be",
+        "hreflang": "bel",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "be",
+        "alphabet": "cyrillic"
+    },
+    "bg_BG": {
+        "name": "Bulgarian",
+        "native": "Български",
+        "iso": "bg",
+        "hreflang": "bg-BG",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "bg",
+        "alphabet": "cyrillic"
+    },
+    "bgn": {
+        "name": "Balochi (western)",
+        "native": "مغربی بلوچی",
+        "iso": "bgn",
+        "hreflang": "bgn",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "balochi"
+    },
+    "bho": {
+        "name": "Bhojpuri",
+        "native": "भोजपुरी",
+        "iso": "bho",
+        "hreflang": "bho",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "devanagari"
+    },
+    "bn_BD": {
+        "name": "Bengali (Bangladesh)",
+        "native": "বাংলা",
+        "iso": "bn",
+        "hreflang": "bn-BD",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "bn",
+        "alphabet": "bengali"
+    },
+    "bn_IN": {
+        "name": "Bengali (India)",
+        "native": "বাংলা (ভারত)",
+        "iso": "bn",
+        "hreflang": "bn-IN",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "bn",
+        "alphabet": "bengali"
+    },
+    "bo": {
+        "name": "Tibetan",
+        "native": "བོད་ཡིག",
+        "iso": "bo",
+        "hreflang": "bo",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "tibetan",
+        "nospace": 1
+    },
+    "bre": {
+        "name": "Breton",
+        "native": "Brezhoneg",
+        "iso": "br",
+        "hreflang": "bre",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "brx": {
+        "name": "Bodo",
+        "native": "बोडो‎",
+        "iso": "brx",
+        "hreflang": "brx",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "devanagari"
+    },
+    "bs_BA": {
+        "name": "Bosnian",
+        "native": "Bosanski",
+        "iso": "bs",
+        "hreflang": "bs-BA",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "bs"
+    },
+    "ca": {
+        "name": "Catalan",
+        "native": "Català",
+        "iso": "ca",
+        "hreflang": "ca",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ca"
+    },
+    "ca_valencia": {
+        "name": "Catalan (Valencian)",
+        "native": "Català (Valencià)",
+        "iso": "ca",
+        "hreflang": "ca",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ca"
+    },
+    "ceb": {
+        "name": "Cebuano",
+        "native": "Cebuano",
+        "iso": "ceb",
+        "hreflang": "ceb",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "ckb": {
+        "name": "Kurdish (Sorani)",
+        "native": "كوردی‎",
+        "iso": "ku",
+        "hreflang": "ckb",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "sorani"
+    },
+    "co": {
+        "name": "Corsican",
+        "native": "Corsu",
+        "iso": "co",
+        "hreflang": "co",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "cor": {
+        "name": "Cornish",
+        "native": "Kernewek",
+        "iso": "kw",
+        "hreflang": "cor",
+        "nplurals": 6,
+        "plural": "(n == 0) ? 0 : ((n == 1) ? 1 : (((n % 100 == 2 || n % 100 == 22 || n % 100 == 42 || n % 100 == 62 || n % 100 == 82) || n % 1000 == 0 && (n % 100000 >= 1000 && n % 100000 <= 20000 || n % 100000 == 40000 || n % 100000 == 60000 || n % 100000 == 80000) || n != 0 && n % 1000000 == 100000) ? 2 : ((n % 100 == 3 || n % 100 == 23 || n % 100 == 43 || n % 100 == 63 || n % 100 == 83) ? 3 : ((n != 1 && (n % 100 == 1 || n % 100 == 21 || n % 100 == 41 || n % 100 == 61 || n % 100 == 81)) ? 4 : 5))))"
+    },
+    "cs_CZ": {
+        "name": "Czech",
+        "native": "Čeština",
+        "iso": "cs",
+        "hreflang": "cs-CZ",
+        "nplurals": 3,
+        "plural": "(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2)",
+        "google": "cs"
+    },
+    "cy": {
+        "name": "Welsh",
+        "native": "Cymraeg",
+        "iso": "cy",
+        "hreflang": "cy",
+        "nplurals": 4,
+        "plural": "(n==1) ? 0 : (n==2) ? 1 : (n != 8 && n != 11) ? 2 : 3",
+        "google": "cy"
+    },
+    "da_DK": {
+        "name": "Danish",
+        "native": "Dansk",
+        "iso": "da",
+        "hreflang": "da-DK",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "da"
+    },
+    "de_AT": {
+        "name": "German (Austria)",
+        "native": "Deutsch (Österreich)",
+        "iso": "de",
+        "hreflang": "de-AT",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "de"
+    },
+    "de_CH": {
+        "name": "German (Switzerland)",
+        "native": "Deutsch (Schweiz)",
+        "iso": "de",
+        "hreflang": "de-CH",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "de"
+    },
+    "de_DE": {
+        "name": "German",
+        "native": "Deutsch",
+        "iso": "de",
+        "hreflang": "de-DE",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "de"
+    },
+    "dsb": {
+        "name": "Lower Sorbian",
+        "native": "Dolnoserbšćina",
+        "iso": "dsb",
+        "hreflang": "dsb",
+        "nplurals": 4,
+        "plural": "(n % 100 == 1) ? 0 : ((n % 100 == 2) ? 1 : ((n % 100 == 3 || n % 100 == 4) ? 2 : 3))"
+    },
+    "dv": {
+        "name": "Dhivehi",
+        "native": "ދިވެހި",
+        "iso": "dv",
+        "hreflang": "dv",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "thaana"
+    },
+    "dzo": {
+        "name": "Dzongkha",
+        "native": "རྫོང་ཁ",
+        "iso": "dz",
+        "hreflang": "dzo",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "tibetan"
+    },
+    "el": {
+        "name": "Greek",
+        "native": "Ελληνικά",
+        "iso": "el",
+        "hreflang": "el",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "el",
+        "alphabet": "greek"
+    },
+    "en_AU": {
+        "name": "English (Australia)",
+        "native": "English (Australia)",
+        "iso": "en",
+        "hreflang": "en-AU",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "en_CA": {
+        "name": "English (Canada)",
+        "native": "English (Canada)",
+        "iso": "en",
+        "hreflang": "en-CA",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "en_GB": {
+        "name": "English (UK)",
+        "native": "English (UK)",
+        "iso": "en",
+        "hreflang": "en-GB",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "en_NZ": {
+        "name": "English (New Zealand)",
+        "native": "English (New Zealand)",
+        "iso": "en",
+        "hreflang": "en-NZ",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "en_US": {
+        "name": "English",
+        "native": "English",
+        "iso": "en",
+        "hreflang": "en-US",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "en_ZA": {
+        "name": "English (South Africa)",
+        "native": "English (South Africa)",
+        "iso": "en",
+        "hreflang": "en-ZA",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "en"
+    },
+    "eo": {
+        "name": "Esperanto",
+        "native": "Esperanto",
+        "iso": "eo",
+        "hreflang": "eo",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "eo"
+    },
+    "es_AN": {
+        "name": "Spanish (Andalusia)",
+        "native": "Español de Andalucía",
+        "iso": "es",
+        "hreflang": "es-AN",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "es_AR": {
+        "name": "Spanish (Argentina)",
+        "native": "Español de Argentina",
+        "iso": "es",
+        "hreflang": "es-AR",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_CL": {
+        "name": "Spanish (Chile)",
+        "native": "Español de Chile",
+        "iso": "es",
+        "hreflang": "es-CL",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_CO": {
+        "name": "Spanish (Colombia)",
+        "native": "Español de Colombia",
+        "iso": "es",
+        "hreflang": "es-CO",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_CR": {
+        "name": "Spanish (Costa Rica)",
+        "native": "Español de Costa Rica",
+        "iso": "es",
+        "hreflang": "es-CR",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_DO": {
+        "name": "Spanish (Dominican Republic)",
+        "native": "Español de República Dominicana",
+        "iso": "es",
+        "hreflang": "es-DO",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_EC": {
+        "name": "Spanish (Ecuador)",
+        "native": "Español de Ecuador",
+        "iso": "es",
+        "hreflang": "es-EC",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_ES": {
+        "name": "Spanish (Spain)",
+        "native": "Español",
+        "iso": "es",
+        "hreflang": "es-ES",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_GT": {
+        "name": "Spanish (Guatemala)",
+        "native": "Español de Guatemala",
+        "iso": "es",
+        "hreflang": "es-GT",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_HN": {
+        "name": "Spanish (Honduras)",
+        "native": "Español de Honduras",
+        "iso": "es",
+        "hreflang": "es-HN",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_MX": {
+        "name": "Spanish (Mexico)",
+        "native": "Español de México",
+        "iso": "es",
+        "hreflang": "es-MX",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_PE": {
+        "name": "Spanish (Peru)",
+        "native": "Español de Perú",
+        "iso": "es",
+        "hreflang": "es-PE",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_PR": {
+        "name": "Spanish (Puerto Rico)",
+        "native": "Español de Puerto Rico",
+        "iso": "es",
+        "hreflang": "es-PR",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_UY": {
+        "name": "Spanish (Uruguay)",
+        "native": "Español de Uruguay",
+        "iso": "es",
+        "hreflang": "es-UY",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "es_VE": {
+        "name": "Spanish (Venezuela)",
+        "native": "Español de Venezuela",
+        "iso": "es",
+        "hreflang": "es-VE",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "es"
+    },
+    "et": {
+        "name": "Estonian",
+        "native": "Eesti",
+        "iso": "et",
+        "hreflang": "et",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "et"
+    },
+    "eu": {
+        "name": "Basque",
+        "native": "Euskara",
+        "iso": "eu",
+        "hreflang": "eu",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "eu"
+    },
+    "ewe": {
+        "name": "Ewe",
+        "native": "Eʋegbe",
+        "iso": "ee",
+        "hreflang": "ewe",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "fa_AF": {
+        "name": "Persian (Afghanistan)",
+        "native": "(فارسی (افغانستان",
+        "iso": "fa",
+        "hreflang": "fa-AF",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "fa",
+        "alphabet": "persian"
+    },
+    "fa_IR": {
+        "name": "Persian",
+        "native": "فارسی",
+        "iso": "fa",
+        "hreflang": "fa-IR",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "fa",
+        "alphabet": "persian"
+    },
+    "fi": {
+        "name": "Finnish",
+        "native": "Suomi",
+        "iso": "fi",
+        "hreflang": "fi",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "fi"
+    },
+    "fo": {
+        "name": "Faroese",
+        "native": "Føroyskt",
+        "iso": "fo",
+        "hreflang": "fo",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "fon": {
+        "name": "Fon",
+        "native": "fɔ̀ngbè",
+        "iso": "fon",
+        "hreflang": "fon",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "fr_BE": {
+        "name": "French (Belgium)",
+        "native": "Français de Belgique",
+        "iso": "fr",
+        "hreflang": "fr-BE",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "fr_CA": {
+        "name": "French (Canada)",
+        "native": "Français du Canada",
+        "iso": "fr",
+        "hreflang": "fr-CA",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "fr_FR": {
+        "name": "French (France)",
+        "native": "Français",
+        "iso": "fr",
+        "hreflang": "fr-FR",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "fr"
+    },
+    "frp": {
+        "name": "Arpitan",
+        "native": "Arpitan",
+        "iso": "frp",
+        "hreflang": "frp",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "fuc": {
+        "name": "Fulah",
+        "native": "Pulaar",
+        "iso": "ff",
+        "hreflang": "fuc",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "fur": {
+        "name": "Friulian",
+        "native": "Friulian",
+        "iso": "fur",
+        "hreflang": "fur",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "fy": {
+        "name": "Frisian",
+        "native": "Frysk",
+        "iso": "fy",
+        "hreflang": "fy",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "ga": {
+        "name": "Irish",
+        "native": "Gaelige",
+        "iso": "ga",
+        "hreflang": "ga",
+        "nplurals": 5,
+        "plural": "(n == 1) ? 0 : ((n == 2) ? 1 : ((n >= 3 && n <= 6) ? 2 : ((n >= 7 && n <= 10) ? 3 : 4)))",
+        "google": "ga"
+    },
+    "gax": {
+        "name": "Borana-Arsi-Guji Oromo",
+        "native": "Afaan Oromoo",
+        "iso": "gax",
+        "hreflang": "gax",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "gd": {
+        "name": "Scottish Gaelic",
+        "native": "Gàidhlig",
+        "iso": "gd",
+        "hreflang": "gd",
+        "nplurals": 4,
+        "plural": "(n == 1 || n == 11) ? 0 : ((n == 2 || n == 12) ? 1 : ((n >= 3 && n <= 10 || n >= 13 && n <= 19) ? 2 : 3))",
+        "google": "gd"
+    },
+    "gl_ES": {
+        "name": "Galician",
+        "native": "Galego",
+        "iso": "gl",
+        "hreflang": "gl-ES",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "gl"
+    },
+    "gu": {
+        "name": "Gujarati",
+        "native": "ગુજરાતી",
+        "iso": "gu",
+        "hreflang": "gu",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "gu",
+        "alphabet": "gujarati"
+    },
+    "hat": {
+        "name": "Haitian Creole",
+        "native": "Kreyol ayisyen",
+        "iso": "ht",
+        "hreflang": "hat",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "hau": {
+        "name": "Hausa",
+        "native": "Harshen Hausa",
+        "iso": "ha",
+        "hreflang": "hau",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ha"
+    },
+    "haw_US": {
+        "name": "Hawaiian",
+        "native": "Ōlelo Hawaiʻi",
+        "iso": "haw",
+        "hreflang": "haw-US",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "haz": {
+        "name": "Hazaragi",
+        "native": "هزاره گی",
+        "iso": "haz",
+        "hreflang": "haz",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "arabic"
+    },
+    "he_IL": {
+        "name": "Hebrew",
+        "native": "עִבְרִית",
+        "iso": "he",
+        "hreflang": "he-IL",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "iw",
+        "alphabet": "hebrew"
+    },
+    "hi_IN": {
+        "name": "Hindi",
+        "native": "हिन्दी",
+        "iso": "hi",
+        "hreflang": "hi-IN",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "hi",
+        "alphabet": "devanagari"
+    },
+    "hr": {
+        "name": "Croatian",
+        "native": "Hrvatski",
+        "iso": "hr",
+        "hreflang": "hr",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "hr"
+    },
+    "hsb": {
+        "name": "Upper Sorbian",
+        "native": "Hornjoserbšćina",
+        "iso": "hsb",
+        "hreflang": "hsb",
+        "nplurals": 4,
+        "plural": "(n % 100 == 1) ? 0 : ((n % 100 == 2) ? 1 : ((n % 100 == 3 || n % 100 == 4) ? 2 : 3))"
+    },
+    "hu_HU": {
+        "name": "Hungarian",
+        "native": "Magyar",
+        "iso": "hu",
+        "hreflang": "hu-HU",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "hu"
+    },
+    "hy": {
+        "name": "Armenian",
+        "native": "Հայերեն",
+        "iso": "hy",
+        "hreflang": "hy",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "hy",
+        "alphabet": "armenian"
+    },
+    "ibo": {
+        "name": "Igbo",
+        "native": "Asụsụ Igbo",
+        "iso": "ig",
+        "hreflang": "ibo",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "ig"
+    },
+    "id_ID": {
+        "name": "Indonesian",
+        "native": "Bahasa Indonesia",
+        "iso": "id",
+        "hreflang": "id-ID",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "id"
+    },
+    "ido": {
+        "name": "Ido",
+        "native": "Ido",
+        "iso": "io",
+        "hreflang": "ido",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "is_IS": {
+        "name": "Icelandic",
+        "native": "Íslenska",
+        "iso": "is",
+        "hreflang": "is-IS",
+        "nplurals": 2,
+        "plural": "n % 10 != 1 || n % 100 == 11",
+        "google": "is"
+    },
+    "it_IT": {
+        "name": "Italian",
+        "native": "Italiano",
+        "iso": "it",
+        "hreflang": "it-IT",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "it"
+    },
+    "ja": {
+        "name": "Japanese",
+        "native": "日本語",
+        "iso": "ja",
+        "hreflang": "ja",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "ja",
+        "alphabet": "kanji",
+        "nospace": 1
+    },
+    "jv_ID": {
+        "name": "Javanese",
+        "native": "Basa Jawa",
+        "iso": "jv",
+        "hreflang": "jv-ID",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "jw"
+    },
+    "ka_GE": {
+        "name": "Georgian",
+        "native": "ქართული",
+        "iso": "ka",
+        "hreflang": "ka-GE",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "ka",
+        "alphabet": "georgian"
+    },
+    "kaa": {
+        "name": "Karakalpak",
+        "native": "Qaraqalpaq tili",
+        "iso": "kaa",
+        "hreflang": "kaa",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "kab": {
+        "name": "Kabyle",
+        "native": "Taqbaylit",
+        "iso": "kab",
+        "hreflang": "kab",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "kal": {
+        "name": "Greenlandic",
+        "native": "Kalaallisut",
+        "iso": "kl",
+        "hreflang": "kal",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "kin": {
+        "name": "Kinyarwanda",
+        "native": "Ikinyarwanda",
+        "iso": "rw",
+        "hreflang": "kin",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "kir": {
+        "name": "Kyrgyz",
+        "native": "Кыргызча",
+        "iso": "ky",
+        "hreflang": "kir",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ky",
+        "alphabet": "cyrillic"
+    },
+    "kk": {
+        "name": "Kazakh",
+        "native": "Қазақ тілі",
+        "iso": "kk",
+        "hreflang": "kk",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "kk",
+        "alphabet": "cyrillic"
+    },
+    "km": {
+        "name": "Khmer",
+        "native": "ភាសាខ្មែរ",
+        "iso": "km",
+        "hreflang": "km",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "km",
+        "alphabet": "khmer",
+        "nospace": 1
+    },
+    "kmr": {
+        "name": "Kurdish (Kurmanji)",
+        "native": "Kurdî",
+        "iso": "ku",
+        "hreflang": "kmr",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "kn": {
+        "name": "Kannada",
+        "native": "ಕನ್ನಡ",
+        "iso": "kn",
+        "hreflang": "kn",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "kn",
+        "alphabet": "kannada"
+    },
+    "ko_KR": {
+        "name": "Korean",
+        "native": "한국어",
+        "iso": "ko",
+        "hreflang": "ko-KR",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "ko",
+        "alphabet": "hangul"
+    },
+    "lb_LU": {
+        "name": "Luxembourgish",
+        "native": "Lëtzebuergesch",
+        "iso": "lb",
+        "hreflang": "lb-LU",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "li": {
+        "name": "Limburgish",
+        "native": "Limburgs",
+        "iso": "li",
+        "hreflang": "li",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "lij": {
+        "name": "Ligurian",
+        "native": "Lìgure",
+        "iso": "lij",
+        "hreflang": "lij",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "lin": {
+        "name": "Lingala",
+        "native": "Ngala",
+        "iso": "ln",
+        "hreflang": "lin",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "lmo": {
+        "name": "Lombard",
+        "native": "Lombardo",
+        "iso": "lmo",
+        "hreflang": "lmo",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "lo": {
+        "name": "Lao",
+        "native": "ພາສາລາວ",
+        "iso": "lo",
+        "hreflang": "lo",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "lo",
+        "alphabet": "lao"
+    },
+    "lt_LT": {
+        "name": "Lithuanian",
+        "native": "Lietuvių kalba",
+        "iso": "lt",
+        "hreflang": "lt-LT",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2)",
+        "google": "lt"
+    },
+    "lug": {
+        "name": "Luganda",
+        "native": "Oluganda",
+        "iso": "lg",
+        "hreflang": "lug",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "lv": {
+        "name": "Latvian",
+        "native": "Latviešu valoda",
+        "iso": "lv",
+        "hreflang": "lv",
+        "nplurals": 3,
+        "plural": "(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2)",
+        "google": "lv"
+    },
+    "mai": {
+        "name": "Maithili",
+        "native": "मैथिली",
+        "iso": "mai",
+        "hreflang": "mai",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "devanagari"
+    },
+    "me_ME": {
+        "name": "Montenegrin",
+        "native": "Crnogorski jezik",
+        "hreflang": "me-ME",
+        "nplurals": 3,
+        "plural": "(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)"
+    },
+    "mfe": {
+        "name": "Mauritian Creole",
+        "native": "Kreol Morisien",
+        "iso": "mfe",
+        "hreflang": "mfe",
+        "nplurals": 1,
+        "plural": "0"
+    },
+    "mg_MG": {
+        "name": "Malagasy",
+        "native": "Malagasy",
+        "iso": "mg",
+        "hreflang": "mg-MG",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "mg"
+    },
+    "mk_MK": {
+        "name": "Macedonian",
+        "native": "Македонски јазик",
+        "iso": "mk",
+        "hreflang": "mk-MK",
+        "nplurals": 2,
+        "plural": "n % 10 != 1 || n % 100 == 11",
+        "google": "mk",
+        "alphabet": "cyrillic"
+    },
+    "ml_IN": {
+        "name": "Malayalam",
+        "native": "മലയാളം",
+        "iso": "ml",
+        "hreflang": "ml-IN",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ml",
+        "alphabet": "malayalam"
+    },
+    "mlt": {
+        "name": "Maltese",
+        "native": "Malti",
+        "iso": "mt",
+        "hreflang": "mlt",
+        "nplurals": 4,
+        "plural": "(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 10) ? 1 : ((n % 100 >= 11 && n % 100 <= 19) ? 2 : 3))",
+        "google": "mt"
+    },
+    "mn": {
+        "name": "Mongolian",
+        "native": "Монгол",
+        "iso": "mn",
+        "hreflang": "mn",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "mn",
+        "alphabet": "cyrillic"
+    },
+    "mr": {
+        "name": "Marathi",
+        "native": "मराठी",
+        "iso": "mr",
+        "hreflang": "mr",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "mr",
+        "alphabet": "devanagari"
+    },
+    "mri": {
+        "name": "Maori",
+        "native": "Te Reo Māori",
+        "iso": "mi",
+        "hreflang": "mri",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "mi"
+    },
+    "ms_MY": {
+        "name": "Malay",
+        "native": "Bahasa Melayu",
+        "iso": "ms",
+        "hreflang": "ms-MY",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "ms"
+    },
+    "my_MM": {
+        "name": "Myanmar (Burmese)",
+        "native": "ဗမာစာ",
+        "iso": "my",
+        "hreflang": "my-MM",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "my",
+        "alphabet": "burmese"
+    },
+    "nb_NO": {
+        "name": "Norwegian (Bokmål)",
+        "native": "Norsk bokmål",
+        "iso": "nb",
+        "hreflang": "nb-NO",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "no"
+    },
+    "ne_NP": {
+        "name": "Nepali",
+        "native": "नेपाली",
+        "iso": "ne",
+        "hreflang": "ne-NP",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ne",
+        "alphabet": "devanagari"
+    },
+    "nl_BE": {
+        "name": "Dutch (Belgium)",
+        "native": "Nederlands (België)",
+        "iso": "nl",
+        "hreflang": "nl-BE",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "nl"
+    },
+    "nl_NL": {
+        "name": "Dutch",
+        "native": "Nederlands",
+        "iso": "nl",
+        "hreflang": "nl-NL",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "nl"
+    },
+    "nn_NO": {
+        "name": "Norwegian (Nynorsk)",
+        "native": "Norsk nynorsk",
+        "iso": "nn",
+        "hreflang": "nn-NO",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "no"
+    },
+    "nqo": {
+        "name": "N’ko",
+        "native": "ߒߞߏ",
+        "iso": "nqo",
+        "hreflang": "nqo",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "nko"
+    },
+    "oci": {
+        "name": "Occitan",
+        "native": "Occitan",
+        "iso": "oc",
+        "hreflang": "oci",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "ory": {
+        "name": "Oriya",
+        "native": "ଓଡ଼ିଆ",
+        "iso": "or",
+        "hreflang": "ory",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "odia"
+    },
+    "os": {
+        "name": "Ossetic",
+        "native": "Ирон",
+        "iso": "os",
+        "hreflang": "os",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "cyrillic"
+    },
+    "pa_IN": {
+        "name": "Panjabi (India)",
+        "native": "ਪੰਜਾਬੀ",
+        "iso": "pa",
+        "hreflang": "pa-IN",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "pa",
+        "alphabet": "gurmukhi"
+    },
+    "pa_PK": {
+        "name": "Punjabi (Pakistan)",
+        "native": "پنجابی",
+        "iso": "pa",
+        "hreflang": "pa-PK",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "pa",
+        "alphabet": "shahmukhi"
+    },
+    "pap_AW": {
+        "name": "Papiamento (Aruba)",
+        "native": "Papiamento",
+        "iso": "pap",
+        "hreflang": "pap-AW",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "pap_CW": {
+        "name": "Papiamento (Curaçao and Bonaire)",
+        "native": "Papiamentu",
+        "iso": "pap",
+        "hreflang": "pap-CW",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "pcd": {
+        "name": "Picard",
+        "native": "Ch’ti",
+        "iso": "pcd",
+        "hreflang": "pcd",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "pcm": {
+        "name": "Nigerian Pidgin",
+        "native": "Nigerian Pidgin",
+        "iso": "pcm",
+        "hreflang": "pcm",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "pl_PL": {
+        "name": "Polish",
+        "native": "Polski",
+        "iso": "pl",
+        "hreflang": "pl-PL",
+        "nplurals": 3,
+        "plural": "(n == 1) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "pl"
+    },
+    "ps": {
+        "name": "Pashto",
+        "native": "پښتو",
+        "iso": "ps",
+        "hreflang": "ps",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "pashto"
+    },
+    "pt_AO": {
+        "name": "Portuguese (Angola)",
+        "native": "Português de Angola",
+        "iso": "pt",
+        "hreflang": "pt-AO",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "pt_BR": {
+        "name": "Portuguese (Brazil)",
+        "native": "Português do Brasil",
+        "iso": "pt",
+        "hreflang": "pt-BR",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "pt-BR"
+    },
+    "pt_PT": {
+        "name": "Portuguese (Portugal)",
+        "native": "Português",
+        "iso": "pt",
+        "hreflang": "pt-PT",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "pt-PT"
+    },
+    "pt_PT_ao90": {
+        "name": "Portuguese (Portugal, AO90)",
+        "native": "Português (AO90)",
+        "iso": "pt",
+        "hreflang": "pt-PT",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "pt-PT"
+    },
+    "rhg": {
+        "name": "Rohingya",
+        "native": "Ruáinga",
+        "iso": "rhg",
+        "hreflang": "rhg",
+        "nplurals": 1,
+        "plural": "0"
+    },
+    "ro_RO": {
+        "name": "Romanian",
+        "native": "Română",
+        "iso": "ro",
+        "hreflang": "ro-RO",
+        "nplurals": 3,
+        "plural": "(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2)",
+        "google": "ro"
+    },
+    "roh": {
+        "name": "Romansh",
+        "native": "Rumantsch",
+        "iso": "rm",
+        "hreflang": "roh",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "ru_RU": {
+        "name": "Russian",
+        "native": "Русский",
+        "iso": "ru",
+        "hreflang": "ru-RU",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "ru",
+        "alphabet": "cyrillic"
+    },
+    "sa_IN": {
+        "name": "Sanskrit",
+        "native": "भारतम्",
+        "iso": "sa",
+        "hreflang": "sa-IN",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "brahmic"
+    },
+    "sah": {
+        "name": "Sakha",
+        "native": "Сахалыы",
+        "iso": "sah",
+        "hreflang": "sah",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "cyrillic"
+    },
+    "scn": {
+        "name": "Sicilian",
+        "native": "Sicilianu",
+        "iso": "scn",
+        "hreflang": "scn",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "si_LK": {
+        "name": "Sinhala",
+        "native": "සිංහල",
+        "iso": "si",
+        "hreflang": "si-LK",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "si",
+        "alphabet": "sinhala"
+    },
+    "sk_SK": {
+        "name": "Slovak",
+        "native": "Slovenčina",
+        "iso": "sk",
+        "hreflang": "sk-SK",
+        "nplurals": 3,
+        "plural": "(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2)",
+        "google": "sk"
+    },
+    "skr": {
+        "name": "Saraiki",
+        "native": "سرائیکی",
+        "iso": "skr",
+        "hreflang": "skr",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "saraiki"
+    },
+    "sl_SI": {
+        "name": "Slovenian",
+        "native": "Slovenščina",
+        "iso": "sl",
+        "hreflang": "sl-SI",
+        "nplurals": 4,
+        "plural": "(n % 100 == 1) ? 0 : ((n % 100 == 2) ? 1 : ((n % 100 == 3 || n % 100 == 4) ? 2 : 3))",
+        "google": "sl"
+    },
+    "sna": {
+        "name": "Shona",
+        "native": "ChiShona",
+        "iso": "sn",
+        "hreflang": "sna",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "snd": {
+        "name": "Sindhi",
+        "native": "سنڌي",
+        "iso": "sd",
+        "hreflang": "snd",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "arabic"
+    },
+    "so_SO": {
+        "name": "Somali",
+        "native": "Afsoomaali",
+        "iso": "so",
+        "hreflang": "so-SO",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "so"
+    },
+    "sq": {
+        "name": "Albanian",
+        "native": "Shqip",
+        "iso": "sq",
+        "hreflang": "sq",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "sq"
+    },
+    "sq_XK": {
+        "name": "Shqip (Kosovo)",
+        "native": "Për Kosovën Shqip",
+        "iso": "sq",
+        "hreflang": "sq-XK",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "sr_RS": {
+        "name": "Serbian",
+        "native": "Српски језик",
+        "iso": "sr",
+        "hreflang": "sr-RS",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "sr",
+        "alphabet": "cyrillic"
+    },
+    "srd": {
+        "name": "Sardinian",
+        "native": "Sardu",
+        "iso": "sc",
+        "hreflang": "srd",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "ssw": {
+        "name": "Swati",
+        "native": "SiSwati",
+        "iso": "ss",
+        "hreflang": "ssw",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "su_ID": {
+        "name": "Sundanese",
+        "native": "Basa Sunda",
+        "iso": "su",
+        "hreflang": "su-ID",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "su"
+    },
+    "sv_SE": {
+        "name": "Swedish",
+        "native": "Svenska",
+        "iso": "sv",
+        "hreflang": "sv-SE",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "sv"
+    },
+    "sw": {
+        "name": "Swahili",
+        "native": "Kiswahili",
+        "iso": "sw",
+        "hreflang": "sw",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "sw"
+    },
+    "syr": {
+        "name": "Syriac",
+        "native": "Syriac",
+        "iso": "syr",
+        "hreflang": "syr",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "syriac"
+    },
+    "szl": {
+        "name": "Silesian",
+        "native": "Ślōnskŏ gŏdka",
+        "iso": "szl",
+        "hreflang": "szl",
+        "nplurals": 3,
+        "plural": "(n==1 ? 0 : n%10>=2 && n%10<=4 && n%100==20 ? 1 : 2)"
+    },
+    "ta_IN": {
+        "name": "Tamil",
+        "native": "தமிழ்",
+        "iso": "ta",
+        "hreflang": "ta-IN",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ta",
+        "alphabet": "tamil"
+    },
+    "ta_LK": {
+        "name": "Tamil (Sri Lanka)",
+        "native": "தமிழ்",
+        "iso": "ta",
+        "hreflang": "ta-LK",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ta",
+        "alphabet": "tamil"
+    },
+    "tah": {
+        "name": "Tahitian",
+        "native": "Reo Tahiti",
+        "iso": "ty",
+        "hreflang": "tah",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "te": {
+        "name": "Telugu",
+        "native": "తెలుగు",
+        "iso": "te",
+        "hreflang": "te",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "te",
+        "alphabet": "telugu"
+    },
+    "tg": {
+        "name": "Tajik",
+        "native": "Тоҷикӣ",
+        "iso": "tg",
+        "hreflang": "tg",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "tg",
+        "alphabet": "cyrillic"
+    },
+    "th": {
+        "name": "Thai",
+        "native": "ไทย",
+        "iso": "th",
+        "hreflang": "th",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "th",
+        "alphabet": "thai",
+        "nospace": 1
+    },
+    "tir": {
+        "name": "Tigrinya",
+        "native": "ትግርኛ",
+        "iso": "ti",
+        "hreflang": "tir",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "geez"
+    },
+    "tl": {
+        "name": "Tagalog",
+        "native": "Tagalog",
+        "iso": "tl",
+        "hreflang": "tl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "tl"
+    },
+    "tr_TR": {
+        "name": "Turkish",
+        "native": "Türkçe",
+        "iso": "tr",
+        "hreflang": "tr-TR",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "google": "tr"
+    },
+    "tt_RU": {
+        "name": "Tatar",
+        "native": "Татар теле",
+        "iso": "tt",
+        "hreflang": "tt-RU",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "cyrillic"
+    },
+    "tuk": {
+        "name": "Turkmen",
+        "native": "Türkmençe",
+        "iso": "tk",
+        "hreflang": "tuk",
+        "nplurals": 2,
+        "plural": "n > 1"
+    },
+    "twd": {
+        "name": "Tweants",
+        "native": "Twents",
+        "iso": "twd",
+        "hreflang": "twd",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "tzm": {
+        "name": "Tamazight (Central Atlas)",
+        "native": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+        "iso": "tzm",
+        "hreflang": "tzm",
+        "nplurals": 2,
+        "plural": "n > 1",
+        "alphabet": "tifinagh"
+    },
+    "ug_CN": {
+        "name": "Uighur",
+        "native": "ئۇيغۇرچە",
+        "iso": "ug",
+        "hreflang": "ug-CN",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "alphabet": "uyghur"
+    },
+    "uk": {
+        "name": "Ukrainian",
+        "native": "Українська",
+        "iso": "uk",
+        "hreflang": "uk",
+        "nplurals": 3,
+        "plural": "(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2)",
+        "google": "uk",
+        "alphabet": "cyrillic"
+    },
+    "ur": {
+        "name": "Urdu",
+        "native": "اردو",
+        "iso": "ur",
+        "hreflang": "ur",
+        "dir": "rtl",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "ur",
+        "alphabet": "persian"
+    },
+    "uz_UZ": {
+        "name": "Uzbek",
+        "native": "O‘zbekcha",
+        "iso": "uz",
+        "hreflang": "uz-UZ",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "uz"
+    },
+    "vec": {
+        "name": "Venetian",
+        "native": "Vèneto",
+        "iso": "vec",
+        "hreflang": "vec",
+        "nplurals": 2,
+        "plural": "n != 1"
+    },
+    "vi": {
+        "name": "Vietnamese",
+        "native": "Tiếng Việt",
+        "iso": "vi",
+        "hreflang": "vi",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "vi"
+    },
+    "wol": {
+        "name": "Wolof",
+        "native": "Wolof",
+        "iso": "wo",
+        "hreflang": "wol",
+        "nplurals": 1,
+        "plural": "0"
+    },
+    "xho": {
+        "name": "Xhosa",
+        "native": "isiXhosa",
+        "iso": "xh",
+        "hreflang": "xho",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "xh"
+    },
+    "yor": {
+        "name": "Yoruba",
+        "native": "Yorùbá",
+        "iso": "yo",
+        "hreflang": "yor",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "yo"
+    },
+    "zgh": {
+        "name": "Tamazight",
+        "native": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+        "iso": "zgh",
+        "hreflang": "zgh",
+        "nplurals": 2,
+        "plural": "n >= 2 && (n < 11 || n > 99)",
+        "alphabet": "tifinagh"
+    },
+    "zh_CN": {
+        "name": "Chinese (China)",
+        "native": "简体中文",
+        "iso": "zh",
+        "hreflang": "zh-CN",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "zh-CN",
+        "alphabet": "simplified-chinese",
+        "nospace": 1
+    },
+    "zh_HK": {
+        "name": "Chinese (Hong Kong)",
+        "native": "香港中文",
+        "iso": "zh",
+        "hreflang": "zh-HK",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "simplified-chinese",
+        "nospace": 1
+    },
+    "zh_SG": {
+        "name": "Chinese (Singapore)",
+        "native": "中文",
+        "iso": "zh",
+        "hreflang": "zh-SG",
+        "nplurals": 1,
+        "plural": "0",
+        "alphabet": "hanyu",
+        "nospace": 1
+    },
+    "zh_TW": {
+        "name": "Chinese (Taiwan)",
+        "native": "繁體中文",
+        "iso": "zh",
+        "hreflang": "zh-TW",
+        "nplurals": 1,
+        "plural": "0",
+        "google": "zh-TW",
+        "alphabet": "hanyu",
+        "nospace": 1
+    },
+    "zul": {
+        "name": "Zulu",
+        "native": "isiZulu",
+        "iso": "zu",
+        "hreflang": "zul",
+        "nplurals": 2,
+        "plural": "n != 1",
+        "google": "zu"
+    }
+}
